@@ -1,0 +1,14 @@
+# Secrets — never commit real API keys
+key.py
+.env
+
+# Local data
+leads.db
+leads_*.xlsx
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
